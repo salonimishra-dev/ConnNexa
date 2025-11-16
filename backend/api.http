@@ -1,0 +1,29 @@
+
+POST http://localhost:2025/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "username"
+  "password"
+  "email"
+  "name"
+}
+
+###
+
+Post http://localhost:2025/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email"
+  "password"
+}
+
+
+GET http://localhost:2025/get_user_and_profile HTTP/1.1
+Content-Type: application/json
+
+{
+  
+}
+
